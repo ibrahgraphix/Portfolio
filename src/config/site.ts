@@ -12,7 +12,7 @@ export const siteConfig = {
   whatsappUrl: 'https://wa.me/255626178632',
   siteUrl: (import.meta.env.VITE_SITE_URL as string | undefined) || 'https://ibrahim-shelukindo.vercel.app',
   cvPath: '/Ibrahim_Shelukindo_CV.pdf',
-  profileImagePath: '/src/assets/images/ibrah.jpg',
+  profileImagePath: '/src/assets/images/ibrah.jpeg',
   social: {
     github: 'https://github.com/ibrahgraphix',
     linkedin: 'https://www.linkedin.com/in/ibrahim-shelukindo-a8a496225',
