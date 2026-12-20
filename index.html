@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ibrahim Shelukindo — Full Stack Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Ibrahim Shelukindo, a Full Stack Developer building reliable web systems with React, Node.js, TypeScript, Go, and PostgreSQL across India and Tanzania."
+    />
+    <meta property="og:title" content="Ibrahim Shelukindo — Full Stack Developer" />
+    <meta
+      property="og:description"
+      content="Portfolio of Ibrahim Shelukindo, a Full Stack Developer building reliable web systems with React, Node.js, TypeScript, Go, and PostgreSQL across India and Tanzania."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Ibrahim Shelukindo" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Ibrahim Shelukindo — Full Stack Developer" />
+    <meta
+      name="twitter:description"
+      content="Full Stack Developer building reliable web systems across India and Tanzania."
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..600;1,9..40,400..600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('is-theme');
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (stored === 'dark' || (stored === 'system' && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Ibrahim Shelukindo",
+        "jobTitle": "Full Stack Developer",
+        "url": "https://ibrahim-shelukindo.vercel.app",
+        "sameAs": [
+          "https://github.com/ibrahgraphix",
+          "https://www.linkedin.com/in/ibrahim-shelukindo-a8a496225"
+        ],
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Arusha",
+          "addressCountry": "TZ"
+        },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "FLAME University"
+        }
+      }
+    </script>
+  </head>
+  <body class="bg-[var(--bg)] text-[var(--ink)] antialiased selection:bg-[var(--accent-soft)] selection:text-[var(--ink)]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
